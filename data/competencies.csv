@@ -1,0 +1,260 @@
+CompetencyID,Competency,BlockID,BlockName,Frequency,Description
+C001,sql,1,Data Analysis & Visualization,3103,Sql — compétence issue de 3103 offres LinkedIn 2024
+C002,data analysis,1,Data Analysis & Visualization,2042,Data Analysis — compétence issue de 2042 offres LinkedIn 2024
+C003,data visualization,1,Data Analysis & Visualization,1707,Data Visualization — compétence issue de 1707 offres LinkedIn 2024
+C004,tableau,1,Data Analysis & Visualization,1258,Tableau — compétence issue de 1258 offres LinkedIn 2024
+C005,data analytics,1,Data Analysis & Visualization,935,Data Analytics — compétence issue de 935 offres LinkedIn 2024
+C006,data warehousing,1,Data Analysis & Visualization,887,Data Warehousing — compétence issue de 887 offres LinkedIn 2024
+C007,data modeling,1,Data Analysis & Visualization,831,Data Modeling — compétence issue de 831 offres LinkedIn 2024
+C008,power bi,1,Data Analysis & Visualization,726,Power Bi — compétence issue de 726 offres LinkedIn 2024
+C009,business intelligence,1,Data Analysis & Visualization,664,Business Intelligence — compétence issue de 664 offres LinkedIn 2024
+C010,data pipelines,1,Data Analysis & Visualization,600,Data Pipelines — compétence issue de 600 offres LinkedIn 2024
+C011,etl,1,Data Analysis & Visualization,561,Etl — compétence issue de 561 offres LinkedIn 2024
+C012,nosql,1,Data Analysis & Visualization,526,Nosql — compétence issue de 526 offres LinkedIn 2024
+C013,data governance,1,Data Analysis & Visualization,523,Data Governance — compétence issue de 523 offres LinkedIn 2024
+C014,data quality,1,Data Analysis & Visualization,468,Data Quality — compétence issue de 468 offres LinkedIn 2024
+C015,reporting,1,Data Analysis & Visualization,460,Reporting — compétence issue de 460 offres LinkedIn 2024
+C016,excel,1,Data Analysis & Visualization,457,Excel — compétence issue de 457 offres LinkedIn 2024
+C017,data integration,1,Data Analysis & Visualization,428,Data Integration — compétence issue de 428 offres LinkedIn 2024
+C018,mysql,1,Data Analysis & Visualization,384,Mysql — compétence issue de 384 offres LinkedIn 2024
+C019,data transformation,1,Data Analysis & Visualization,273,Data Transformation — compétence issue de 273 offres LinkedIn 2024
+C020,pandas,1,Data Analysis & Visualization,261,Pandas — compétence issue de 261 offres LinkedIn 2024
+C021,data collection,1,Data Analysis & Visualization,229,Data Collection — compétence issue de 229 offres LinkedIn 2024
+C022,numpy,1,Data Analysis & Visualization,224,Numpy — compétence issue de 224 offres LinkedIn 2024
+C023,data reporting,1,Data Analysis & Visualization,186,Data Reporting — compétence issue de 186 offres LinkedIn 2024
+C024,data preparation,1,Data Analysis & Visualization,176,Data Preparation — compétence issue de 176 offres LinkedIn 2024
+C025,data cleaning,1,Data Analysis & Visualization,155,Data Cleaning — compétence issue de 155 offres LinkedIn 2024
+C026,sql server,1,Data Analysis & Visualization,151,Sql Server — compétence issue de 151 offres LinkedIn 2024
+C027,dbt,1,Data Analysis & Visualization,151,Dbt — compétence issue de 151 offres LinkedIn 2024
+C028,looker,1,Data Analysis & Visualization,141,Looker — compétence issue de 141 offres LinkedIn 2024
+C029,nosql databases,1,Data Analysis & Visualization,137,Nosql Databases — compétence issue de 137 offres LinkedIn 2024
+C030,data warehouse,1,Data Analysis & Visualization,136,Data Warehouse — compétence issue de 136 offres LinkedIn 2024
+C031,dashboards,1,Data Analysis & Visualization,135,Dashboards — compétence issue de 135 offres LinkedIn 2024
+C032,microsoft excel,1,Data Analysis & Visualization,129,Microsoft Excel — compétence issue de 129 offres LinkedIn 2024
+C033,data gathering,1,Data Analysis & Visualization,117,Data Gathering — compétence issue de 117 offres LinkedIn 2024
+C034,etl processes,1,Data Analysis & Visualization,117,Etl Processes — compétence issue de 117 offres LinkedIn 2024
+C035,data lake,1,Data Analysis & Visualization,115,Data Lake — compétence issue de 115 offres LinkedIn 2024
+C036,etl pipelines,1,Data Analysis & Visualization,114,Etl Pipelines — compétence issue de 114 offres LinkedIn 2024
+C037,data profiling,1,Data Analysis & Visualization,113,Data Profiling — compétence issue de 113 offres LinkedIn 2024
+C038,data lakes,1,Data Analysis & Visualization,103,Data Lakes — compétence issue de 103 offres LinkedIn 2024
+C039,data warehouses,1,Data Analysis & Visualization,99,Data Warehouses — compétence issue de 99 offres LinkedIn 2024
+C040,tsql,1,Data Analysis & Visualization,93,Tsql — compétence issue de 93 offres LinkedIn 2024
+C041,data quality management,1,Data Analysis & Visualization,88,Data Quality Management — compétence issue de 88 offres LinkedIn 2024
+C042,postgresql,1,Data Analysis & Visualization,87,Postgresql — compétence issue de 87 offres LinkedIn 2024
+C043,microsoft sql server,1,Data Analysis & Visualization,85,Microsoft Sql Server — compétence issue de 85 offres LinkedIn 2024
+C044,informatica,1,Data Analysis & Visualization,81,Informatica — compétence issue de 81 offres LinkedIn 2024
+C045,data wrangling,1,Data Analysis & Visualization,76,Data Wrangling — compétence issue de 76 offres LinkedIn 2024
+C046,google analytics,1,Data Analysis & Visualization,73,Google Analytics — compétence issue de 73 offres LinkedIn 2024
+C047,data visualization tools,1,Data Analysis & Visualization,67,Data Visualization Tools — compétence issue de 67 offres LinkedIn 2024
+C048,data lineage,1,Data Analysis & Visualization,66,Data Lineage — compétence issue de 66 offres LinkedIn 2024
+C049,microsoft power bi,1,Data Analysis & Visualization,66,Microsoft Power Bi — compétence issue de 66 offres LinkedIn 2024
+C050,data quality assurance,1,Data Analysis & Visualization,62,Data Quality Assurance — compétence issue de 62 offres LinkedIn 2024
+C051,business intelligence (bi),1,Data Analysis & Visualization,59,Business Intelligence (Bi) — compétence issue de 59 offres LinkedIn 2024
+C052,matplotlib,1,Data Analysis & Visualization,55,Matplotlib — compétence issue de 55 offres LinkedIn 2024
+C053,ms excel,1,Data Analysis & Visualization,54,Ms Excel — compétence issue de 54 offres LinkedIn 2024
+C054,nosql implementation,1,Data Analysis & Visualization,53,Nosql Implementation — compétence issue de 53 offres LinkedIn 2024
+C055,qlik,1,Data Analysis & Visualization,52,Qlik — compétence issue de 52 offres LinkedIn 2024
+C056,etl tools,1,Data Analysis & Visualization,51,Etl Tools — compétence issue de 51 offres LinkedIn 2024
+C057,etl pipeline,1,Data Analysis & Visualization,46,Etl Pipeline — compétence issue de 46 offres LinkedIn 2024
+C058,data pipeline,1,Data Analysis & Visualization,46,Data Pipeline — compétence issue de 46 offres LinkedIn 2024
+C059,dimensional data modeling,1,Data Analysis & Visualization,45,Dimensional Data Modeling — compétence issue de 45 offres LinkedIn 2024
+C060,pl/sql,1,Data Analysis & Visualization,43,Pl/Sql — compétence issue de 43 offres LinkedIn 2024
+C061,epic clarity reporting,1,Data Analysis & Visualization,43,Epic Clarity Reporting — compétence issue de 43 offres LinkedIn 2024
+C062,etl/elt,1,Data Analysis & Visualization,43,Etl/Elt — compétence issue de 43 offres LinkedIn 2024
+C063,data storytelling,1,Data Analysis & Visualization,42,Data Storytelling — compétence issue de 42 offres LinkedIn 2024
+C064,dashboard development,1,Data Analysis & Visualization,42,Dashboard Development — compétence issue de 42 offres LinkedIn 2024
+C065,dashboarding,1,Data Analysis & Visualization,40,Dashboarding — compétence issue de 40 offres LinkedIn 2024
+C066,azure data lake,1,Data Analysis & Visualization,40,Azure Data Lake — compétence issue de 40 offres LinkedIn 2024
+C067,data visualizations,1,Data Analysis & Visualization,39,Data Visualizations — compétence issue de 39 offres LinkedIn 2024
+C068,elt,1,Data Analysis & Visualization,39,Elt — compétence issue de 39 offres LinkedIn 2024
+C069,financial reporting,1,Data Analysis & Visualization,39,Financial Reporting — compétence issue de 39 offres LinkedIn 2024
+C070,azure sql,1,Data Analysis & Visualization,39,Azure Sql — compétence issue de 39 offres LinkedIn 2024
+C071,qlikview,1,Data Analysis & Visualization,37,Qlikview — compétence issue de 37 offres LinkedIn 2024
+C072,dashboard creation,1,Data Analysis & Visualization,35,Dashboard Creation — compétence issue de 35 offres LinkedIn 2024
+C073,seaborn,1,Data Analysis & Visualization,35,Seaborn — compétence issue de 35 offres LinkedIn 2024
+C074,econometrics,1,Data Analysis & Visualization,33,Econometrics — compétence issue de 33 offres LinkedIn 2024
+C075,talend,1,Data Analysis & Visualization,32,Talend — compétence issue de 32 offres LinkedIn 2024
+C076,exploratory data analysis,1,Data Analysis & Visualization,32,Exploratory Data Analysis — compétence issue de 32 offres LinkedIn 2024
+C077,business intelligence tools,1,Data Analysis & Visualization,31,Business Intelligence Tools — compétence issue de 31 offres LinkedIn 2024
+C078,cloud based data warehousing services,1,Data Analysis & Visualization,31,Cloud Based Data Warehousing Services — compétence issue de 31 offres LinkedIn 2024
+C079,sql queries,1,Data Analysis & Visualization,30,Sql Queries — compétence issue de 30 offres LinkedIn 2024
+C080,cloudbased data warehousing,1,Data Analysis & Visualization,30,Cloudbased Data Warehousing — compétence issue de 30 offres LinkedIn 2024
+C081,data pipeline frameworks,1,Data Analysis & Visualization,29,Data Pipeline Frameworks — compétence issue de 29 offres LinkedIn 2024
+C082,metrics,1,Data Analysis & Visualization,28,Metrics — compétence issue de 28 offres LinkedIn 2024
+C083,performance metrics,1,Data Analysis & Visualization,28,Performance Metrics — compétence issue de 28 offres LinkedIn 2024
+C084,delta lake,1,Data Analysis & Visualization,27,Delta Lake — compétence issue de 27 offres LinkedIn 2024
+C085,data quality control,1,Data Analysis & Visualization,27,Data Quality Control — compétence issue de 27 offres LinkedIn 2024
+C086,reporting tools,1,Data Analysis & Visualization,25,Reporting Tools — compétence issue de 25 offres LinkedIn 2024
+C087,data catalog,1,Data Analysis & Visualization,24,Data Catalog — compétence issue de 24 offres LinkedIn 2024
+C088,healthcare data analysis,1,Data Analysis & Visualization,23,Healthcare Data Analysis — compétence issue de 23 offres LinkedIn 2024
+C089,etl development,1,Data Analysis & Visualization,23,Etl Development — compétence issue de 23 offres LinkedIn 2024
+C090,spreadsheets,1,Data Analysis & Visualization,21,Spreadsheets — compétence issue de 21 offres LinkedIn 2024
+C091,kpis,1,Data Analysis & Visualization,21,Kpis — compétence issue de 21 offres LinkedIn 2024
+C092,ms sql server,1,Data Analysis & Visualization,21,Ms Sql Server — compétence issue de 21 offres LinkedIn 2024
+C093,cloudbased data warehousing services,1,Data Analysis & Visualization,20,Cloudbased Data Warehousing Services — compétence issue de 20 offres LinkedIn 2024
+C094,advanced excel,1,Data Analysis & Visualization,20,Advanced Excel — compétence issue de 20 offres LinkedIn 2024
+C095,green belt certification,1,Data Analysis & Visualization,18,Green Belt Certification — compétence issue de 18 offres LinkedIn 2024
+C096,data cataloging,1,Data Analysis & Visualization,18,Data Cataloging — compétence issue de 18 offres LinkedIn 2024
+C097,financial data analysis,1,Data Analysis & Visualization,17,Financial Data Analysis — compétence issue de 17 offres LinkedIn 2024
+C098,data analysis tools,1,Data Analysis & Visualization,16,Data Analysis Tools — compétence issue de 16 offres LinkedIn 2024
+C099,spark sql,1,Data Analysis & Visualization,16,Spark Sql — compétence issue de 16 offres LinkedIn 2024
+C100,sql databases,1,Data Analysis & Visualization,16,Sql Databases — compétence issue de 16 offres LinkedIn 2024
+C101,etl (extract transform load),1,Data Analysis & Visualization,15,Etl (Extract Transform Load) — compétence issue de 15 offres LinkedIn 2024
+C102,data quality checks,1,Data Analysis & Visualization,15,Data Quality Checks — compétence issue de 15 offres LinkedIn 2024
+C103,data pipeline development,1,Data Analysis & Visualization,15,Data Pipeline Development — compétence issue de 15 offres LinkedIn 2024
+C104,4+ years of data warehousing experience,1,Data Analysis & Visualization,15,4+ Years Of Data Warehousing Experience — compétence issue de 15 offres LinkedIn 2024
+C105,4+ years of experience with nosql implementation,1,Data Analysis & Visualization,15,4+ Years Of Experience With Nosql Implementation — compétence issue de 15 offres LinkedIn 2024
+C106,clinical data analysis,1,Data Analysis & Visualization,15,Clinical Data Analysis — compétence issue de 15 offres LinkedIn 2024
+C107,plotly,1,Data Analysis & Visualization,15,Plotly — compétence issue de 15 offres LinkedIn 2024
+C108,data quality tools,1,Data Analysis & Visualization,15,Data Quality Tools — compétence issue de 15 offres LinkedIn 2024
+C109,data warehouse design,1,Data Analysis & Visualization,14,Data Warehouse Design — compétence issue de 14 offres LinkedIn 2024
+C110,big data analytics,1,Data Analysis & Visualization,14,Big Data Analytics — compétence issue de 14 offres LinkedIn 2024
+C111,google sheets,1,Data Analysis & Visualization,14,Google Sheets — compétence issue de 14 offres LinkedIn 2024
+C112,nosql implementation (mongo cassandra),1,Data Analysis & Visualization,13,Nosql Implementation (Mongo Cassandra) — compétence issue de 13 offres LinkedIn 2024
+C113,data warehousing (redshift snowflake),1,Data Analysis & Visualization,13,Data Warehousing (Redshift Snowflake) — compétence issue de 13 offres LinkedIn 2024
+C114,sparksql,1,Data Analysis & Visualization,13,Sparksql — compétence issue de 13 offres LinkedIn 2024
+C115,etl processing,1,Data Analysis & Visualization,13,Etl Processing — compétence issue de 13 offres LinkedIn 2024
+C116,data quality assessment,1,Data Analysis & Visualization,13,Data Quality Assessment — compétence issue de 13 offres LinkedIn 2024
+C117,azure sql database,1,Data Analysis & Visualization,13,Azure Sql Database — compétence issue de 13 offres LinkedIn 2024
+C118,dashboard,1,Data Analysis & Visualization,13,Dashboard — compétence issue de 13 offres LinkedIn 2024
+C119,kpi,1,Data Analysis & Visualization,13,Kpi — compétence issue de 13 offres LinkedIn 2024
+C120,structured query language (sql),1,Data Analysis & Visualization,12,Structured Query Language (Sql) — compétence issue de 12 offres LinkedIn 2024
+C121,tableau prep,1,Data Analysis & Visualization,12,Tableau Prep — compétence issue de 12 offres LinkedIn 2024
+C122,microsoft sql,1,Data Analysis & Visualization,12,Microsoft Sql — compétence issue de 12 offres LinkedIn 2024
+C123,productionready data pipelines,1,Data Analysis & Visualization,12,Productionready Data Pipelines — compétence issue de 12 offres LinkedIn 2024
+C124,cloud data pipelines,1,Data Analysis & Visualization,12,Cloud Data Pipelines — compétence issue de 12 offres LinkedIn 2024
+C125,advanced sql,1,Data Analysis & Visualization,12,Advanced Sql — compétence issue de 12 offres LinkedIn 2024
+C126,etl frameworks,1,Data Analysis & Visualization,12,Etl Frameworks — compétence issue de 12 offres LinkedIn 2024
+C127,cloud based data warehousing,1,Data Analysis & Visualization,11,Cloud Based Data Warehousing — compétence issue de 11 offres LinkedIn 2024
+C128,business data analysis,1,Data Analysis & Visualization,11,Business Data Analysis — compétence issue de 11 offres LinkedIn 2024
+C129,data pipeline architecture,1,Data Analysis & Visualization,11,Data Pipeline Architecture — compétence issue de 11 offres LinkedIn 2024
+C130,etl workflow implementation,1,Data Analysis & Visualization,11,Etl Workflow Implementation — compétence issue de 11 offres LinkedIn 2024
+C131,distributed data/computing tools (mapreduce hadoop hive emr kafka spark gurobi mysql),1,Data Analysis & Visualization,10,Distributed Data/Computing Tools (Mapreduce Hadoop Hive Emr Kafka Spark Gurobi Mysql) — compétence issue de 10 offres LinkedIn 2024
+C132,tableau desktop,1,Data Analysis & Visualization,10,Tableau Desktop — compétence issue de 10 offres LinkedIn 2024
+C133,qlik sense,1,Data Analysis & Visualization,10,Qlik Sense — compétence issue de 10 offres LinkedIn 2024
+C134,reporting systems,1,Data Analysis & Visualization,10,Reporting Systems — compétence issue de 10 offres LinkedIn 2024
+C135,excellent communication skills,1,Data Analysis & Visualization,10,Excellent Communication Skills — compétence issue de 10 offres LinkedIn 2024
+C136,sql interfaces,1,Data Analysis & Visualization,10,Sql Interfaces — compétence issue de 10 offres LinkedIn 2024
+C137,data transformations,1,Data Analysis & Visualization,10,Data Transformations — compétence issue de 10 offres LinkedIn 2024
+C138,data quality improvement,1,Data Analysis & Visualization,10,Data Quality Improvement — compétence issue de 10 offres LinkedIn 2024
+C139,informatica powercenter,1,Data Analysis & Visualization,10,Informatica Powercenter — compétence issue de 10 offres LinkedIn 2024
+C140,data studio,1,Data Analysis & Visualization,10,Data Studio — compétence issue de 10 offres LinkedIn 2024
+C141,machine learning,2,Machine Learning Supervisé,2082,Machine Learning — compétence issue de 2082 offres LinkedIn 2024
+C142,tensorflow,2,Machine Learning Supervisé,613,Tensorflow — compétence issue de 613 offres LinkedIn 2024
+C143,pytorch,2,Machine Learning Supervisé,546,Pytorch — compétence issue de 546 offres LinkedIn 2024
+C144,deep learning,2,Machine Learning Supervisé,534,Deep Learning — compétence issue de 534 offres LinkedIn 2024
+C145,a/b testing,2,Machine Learning Supervisé,316,A/B Testing — compétence issue de 316 offres LinkedIn 2024
+C146,scikitlearn,2,Machine Learning Supervisé,251,Scikitlearn — compétence issue de 251 offres LinkedIn 2024
+C147,reinforcement learning,2,Machine Learning Supervisé,197,Reinforcement Learning — compétence issue de 197 offres LinkedIn 2024
+C148,predictive modeling,2,Machine Learning Supervisé,178,Predictive Modeling — compétence issue de 178 offres LinkedIn 2024
+C149,computer vision,2,Machine Learning Supervisé,174,Computer Vision — compétence issue de 174 offres LinkedIn 2024
+C150,model deployment,2,Machine Learning Supervisé,133,Model Deployment — compétence issue de 133 offres LinkedIn 2024
+C151,predictive analytics,2,Machine Learning Supervisé,119,Predictive Analytics — compétence issue de 119 offres LinkedIn 2024
+C152,feature engineering,2,Machine Learning Supervisé,105,Feature Engineering — compétence issue de 105 offres LinkedIn 2024
+C153,mlflow,2,Machine Learning Supervisé,100,Mlflow — compétence issue de 100 offres LinkedIn 2024
+C154,keras,2,Machine Learning Supervisé,100,Keras — compétence issue de 100 offres LinkedIn 2024
+C155,model training,2,Machine Learning Supervisé,96,Model Training — compétence issue de 96 offres LinkedIn 2024
+C156,model evaluation,2,Machine Learning Supervisé,95,Model Evaluation — compétence issue de 95 offres LinkedIn 2024
+C157,data accuracy,2,Machine Learning Supervisé,95,Data Accuracy — compétence issue de 95 offres LinkedIn 2024
+C158,neural networks,2,Machine Learning Supervisé,66,Neural Networks — compétence issue de 66 offres LinkedIn 2024
+C159,audio classification,2,Machine Learning Supervisé,65,Audio Classification — compétence issue de 65 offres LinkedIn 2024
+C160,accuracy,2,Machine Learning Supervisé,63,Accuracy — compétence issue de 63 offres LinkedIn 2024
+C161,classification,2,Machine Learning Supervisé,55,Classification — compétence issue de 55 offres LinkedIn 2024
+C162,supervised learning,2,Machine Learning Supervisé,55,Supervised Learning — compétence issue de 55 offres LinkedIn 2024
+C163,data classification,2,Machine Learning Supervisé,52,Data Classification — compétence issue de 52 offres LinkedIn 2024
+C164,machine learning algorithms,2,Machine Learning Supervisé,47,Machine Learning Algorithms — compétence issue de 47 offres LinkedIn 2024
+C165,machine learning (ml),2,Machine Learning Supervisé,45,Machine Learning (Ml) — compétence issue de 45 offres LinkedIn 2024
+C166,model monitoring,2,Machine Learning Supervisé,43,Model Monitoring — compétence issue de 43 offres LinkedIn 2024
+C167,xgboost,2,Machine Learning Supervisé,43,Xgboost — compétence issue de 43 offres LinkedIn 2024
+C168,logistic regression,2,Machine Learning Supervisé,40,Logistic Regression — compétence issue de 40 offres LinkedIn 2024
+C169,random forest,2,Machine Learning Supervisé,39,Random Forest — compétence issue de 39 offres LinkedIn 2024
+C170,decision trees,2,Machine Learning Supervisé,39,Decision Trees — compétence issue de 39 offres LinkedIn 2024
+C171,machine learning engineering,2,Machine Learning Supervisé,39,Machine Learning Engineering — compétence issue de 39 offres LinkedIn 2024
+C172,machine learning models,2,Machine Learning Supervisé,32,Machine Learning Models — compétence issue de 32 offres LinkedIn 2024
+C173,machine learning model development,2,Machine Learning Supervisé,25,Machine Learning Model Development — compétence issue de 25 offres LinkedIn 2024
+C174,machine learning frameworks,2,Machine Learning Supervisé,23,Machine Learning Frameworks — compétence issue de 23 offres LinkedIn 2024
+C175,hyperparameter tuning,2,Machine Learning Supervisé,23,Hyperparameter Tuning — compétence issue de 23 offres LinkedIn 2024
+C176,linear regression,2,Machine Learning Supervisé,23,Linear Regression — compétence issue de 23 offres LinkedIn 2024
+C177,deep learning frameworks,2,Machine Learning Supervisé,21,Deep Learning Frameworks — compétence issue de 21 offres LinkedIn 2024
+C178,machine learning operations,2,Machine Learning Supervisé,20,Machine Learning Operations — compétence issue de 20 offres LinkedIn 2024
+C179,object detection,2,Machine Learning Supervisé,18,Object Detection — compétence issue de 18 offres LinkedIn 2024
+C180,opencv,2,Machine Learning Supervisé,18,Opencv — compétence issue de 18 offres LinkedIn 2024
+C181,sklearn,2,Machine Learning Supervisé,15,Sklearn — compétence issue de 15 offres LinkedIn 2024
+C182,scikit learn,2,Machine Learning Supervisé,15,Scikit Learn — compétence issue de 15 offres LinkedIn 2024
+C183,machine learning operations (ml ops),2,Machine Learning Supervisé,14,Machine Learning Operations (Ml Ops) — compétence issue de 14 offres LinkedIn 2024
+C184,cnn,2,Machine Learning Supervisé,14,Cnn — compétence issue de 14 offres LinkedIn 2024
+C185,feature selection,2,Machine Learning Supervisé,14,Feature Selection — compétence issue de 14 offres LinkedIn 2024
+C186,transfer learning,2,Machine Learning Supervisé,13,Transfer Learning — compétence issue de 13 offres LinkedIn 2024
+C187,machine learning engineer,2,Machine Learning Supervisé,13,Machine Learning Engineer — compétence issue de 13 offres LinkedIn 2024
+C188,cnns,2,Machine Learning Supervisé,12,Cnns — compétence issue de 12 offres LinkedIn 2024
+C189,support vector machines,2,Machine Learning Supervisé,12,Support Vector Machines — compétence issue de 12 offres LinkedIn 2024
+C190,machine learning libraries,2,Machine Learning Supervisé,10,Machine Learning Libraries — compétence issue de 10 offres LinkedIn 2024
+C191,random forests,2,Machine Learning Supervisé,10,Random Forests — compétence issue de 10 offres LinkedIn 2024
+C192,clustering,3,Machine Learning Non Supervisé,84,Clustering — compétence issue de 84 offres LinkedIn 2024
+C193,anomaly detection,3,Machine Learning Non Supervisé,60,Anomaly Detection — compétence issue de 60 offres LinkedIn 2024
+C194,unsupervised learning,3,Machine Learning Non Supervisé,43,Unsupervised Learning — compétence issue de 43 offres LinkedIn 2024
+C195,dimensionality reduction,3,Machine Learning Non Supervisé,13,Dimensionality Reduction — compétence issue de 13 offres LinkedIn 2024
+C196,natural language processing,4,NLP (Natural Language Processing),282,Natural Language Processing — compétence issue de 282 offres LinkedIn 2024
+C197,nlp,4,NLP (Natural Language Processing),266,Nlp — compétence issue de 266 offres LinkedIn 2024
+C198,llms,4,NLP (Natural Language Processing),144,Llms — compétence issue de 144 offres LinkedIn 2024
+C199,generative ai,4,NLP (Natural Language Processing),142,Generative Ai — compétence issue de 142 offres LinkedIn 2024
+C200,large language models,4,NLP (Natural Language Processing),56,Large Language Models — compétence issue de 56 offres LinkedIn 2024
+C201,natural language processing (nlp),4,NLP (Natural Language Processing),30,Natural Language Processing (Nlp) — compétence issue de 30 offres LinkedIn 2024
+C202,llm,4,NLP (Natural Language Processing),28,Llm — compétence issue de 28 offres LinkedIn 2024
+C203,transformers,4,NLP (Natural Language Processing),25,Transformers — compétence issue de 25 offres LinkedIn 2024
+C204,ownership,4,NLP (Natural Language Processing),23,Ownership — compétence issue de 23 offres LinkedIn 2024
+C205,text mining,4,NLP (Natural Language Processing),19,Text Mining — compétence issue de 19 offres LinkedIn 2024
+C206,langchain,4,NLP (Natural Language Processing),19,Langchain — compétence issue de 19 offres LinkedIn 2024
+C207,container orchestration,4,NLP (Natural Language Processing),16,Container Orchestration — compétence issue de 16 offres LinkedIn 2024
+C208,speech recognition,4,NLP (Natural Language Processing),16,Speech Recognition — compétence issue de 16 offres LinkedIn 2024
+C209,sentiment analysis,4,NLP (Natural Language Processing),16,Sentiment Analysis — compétence issue de 16 offres LinkedIn 2024
+C210,nltk,4,NLP (Natural Language Processing),16,Nltk — compétence issue de 16 offres LinkedIn 2024
+C211,containers,4,NLP (Natural Language Processing),14,Containers — compétence issue de 14 offres LinkedIn 2024
+C212,azure data lake storage,4,NLP (Natural Language Processing),14,Azure Data Lake Storage — compétence issue de 14 offres LinkedIn 2024
+C213,spacy,4,NLP (Natural Language Processing),14,Spacy — compétence issue de 14 offres LinkedIn 2024
+C214,hugging face,4,NLP (Natural Language Processing),13,Hugging Face — compétence issue de 13 offres LinkedIn 2024
+C215,insight generation,4,NLP (Natural Language Processing),13,Insight Generation — compétence issue de 13 offres LinkedIn 2024
+C216,large language models (llms),4,NLP (Natural Language Processing),13,Large Language Models (Llms) — compétence issue de 13 offres LinkedIn 2024
+C217,gensim,4,NLP (Natural Language Processing),12,Gensim — compétence issue de 12 offres LinkedIn 2024
+C218,gpt,4,NLP (Natural Language Processing),12,Gpt — compétence issue de 12 offres LinkedIn 2024
+C219,systems ownership,4,NLP (Natural Language Processing),11,Systems Ownership — compétence issue de 11 offres LinkedIn 2024
+C220,conversational ai,4,NLP (Natural Language Processing),11,Conversational Ai — compétence issue de 11 offres LinkedIn 2024
+C221,energy efficiency,4,NLP (Natural Language Processing),10,Energy Efficiency — compétence issue de 10 offres LinkedIn 2024
+C222,bert,4,NLP (Natural Language Processing),10,Bert — compétence issue de 10 offres LinkedIn 2024
+C223,data science,5,Statistiques & Mathématiques,1238,Data Science — compétence issue de 1238 offres LinkedIn 2024
+C224,statistics,5,Statistiques & Mathématiques,791,Statistics — compétence issue de 791 offres LinkedIn 2024
+C225,analytical skills,5,Statistiques & Mathématiques,577,Analytical Skills — compétence issue de 577 offres LinkedIn 2024
+C226,statistical analysis,5,Statistiques & Mathématiques,447,Statistical Analysis — compétence issue de 447 offres LinkedIn 2024
+C227,statistical modeling,5,Statistiques & Mathématiques,270,Statistical Modeling — compétence issue de 270 offres LinkedIn 2024
+C228,hypothesis testing,5,Statistiques & Mathématiques,168,Hypothesis Testing — compétence issue de 168 offres LinkedIn 2024
+C229,optimization,5,Statistiques & Mathématiques,136,Optimization — compétence issue de 136 offres LinkedIn 2024
+C230,statistical methods,5,Statistiques & Mathématiques,119,Statistical Methods — compétence issue de 119 offres LinkedIn 2024
+C231,statistical techniques,5,Statistiques & Mathématiques,108,Statistical Techniques — compétence issue de 108 offres LinkedIn 2024
+C232,quantitative analysis,5,Statistiques & Mathématiques,76,Quantitative Analysis — compétence issue de 76 offres LinkedIn 2024
+C233,experimental design,5,Statistiques & Mathématiques,46,Experimental Design — compétence issue de 46 offres LinkedIn 2024
+C234,causal inference,5,Statistiques & Mathématiques,45,Causal Inference — compétence issue de 45 offres LinkedIn 2024
+C235,biostatistics,5,Statistiques & Mathématiques,43,Biostatistics — compétence issue de 43 offres LinkedIn 2024
+C236,performance optimization,5,Statistiques & Mathématiques,41,Performance Optimization — compétence issue de 41 offres LinkedIn 2024
+C237,simulation,5,Statistiques & Mathématiques,37,Simulation — compétence issue de 37 offres LinkedIn 2024
+C238,linear algebra,5,Statistiques & Mathématiques,32,Linear Algebra — compétence issue de 32 offres LinkedIn 2024
+C239,probability,5,Statistiques & Mathématiques,31,Probability — compétence issue de 31 offres LinkedIn 2024
+C240,scipy,5,Statistiques & Mathématiques,29,Scipy — compétence issue de 29 offres LinkedIn 2024
+C241,model optimization,5,Statistiques & Mathématiques,28,Model Optimization — compétence issue de 28 offres LinkedIn 2024
+C242,regression analysis,5,Statistiques & Mathématiques,26,Regression Analysis — compétence issue de 26 offres LinkedIn 2024
+C243,data optimization,5,Statistiques & Mathématiques,24,Data Optimization — compétence issue de 24 offres LinkedIn 2024
+C244,mathematical modeling,5,Statistiques & Mathématiques,19,Mathematical Modeling — compétence issue de 19 offres LinkedIn 2024
+C245,query optimization,5,Statistiques & Mathématiques,18,Query Optimization — compétence issue de 18 offres LinkedIn 2024
+C246,optimization algorithms,5,Statistiques & Mathématiques,18,Optimization Algorithms — compétence issue de 18 offres LinkedIn 2024
+C247,process optimization,5,Statistiques & Mathématiques,18,Process Optimization — compétence issue de 18 offres LinkedIn 2024
+C248,advanced statistical techniques,5,Statistiques & Mathématiques,17,Advanced Statistical Techniques — compétence issue de 17 offres LinkedIn 2024
+C249,applied statistics,5,Statistiques & Mathématiques,16,Applied Statistics — compétence issue de 16 offres LinkedIn 2024
+C250,calculus,5,Statistiques & Mathématiques,15,Calculus — compétence issue de 15 offres LinkedIn 2024
+C251,descriptive statistics,5,Statistiques & Mathématiques,13,Descriptive Statistics — compétence issue de 13 offres LinkedIn 2024
+C252,cost optimization,5,Statistiques & Mathématiques,13,Cost Optimization — compétence issue de 13 offres LinkedIn 2024
+C253,database optimization,5,Statistiques & Mathématiques,13,Database Optimization — compétence issue de 13 offres LinkedIn 2024
+C254,probability theory,5,Statistiques & Mathématiques,12,Probability Theory — compétence issue de 12 offres LinkedIn 2024
+C255,survival analysis,5,Statistiques & Mathématiques,12,Survival Analysis — compétence issue de 12 offres LinkedIn 2024
+C256,strong analytical skills,5,Statistiques & Mathématiques,12,Strong Analytical Skills — compétence issue de 12 offres LinkedIn 2024
+C257,ml model efficiency optimization,5,Statistiques & Mathématiques,11,Ml Model Efficiency Optimization — compétence issue de 11 offres LinkedIn 2024
+C258,sql optimization,5,Statistiques & Mathématiques,10,Sql Optimization — compétence issue de 10 offres LinkedIn 2024
+C259,bayesian statistics,5,Statistiques & Mathématiques,10,Bayesian Statistics — compétence issue de 10 offres LinkedIn 2024
